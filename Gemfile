@@ -4,7 +4,7 @@ gem "rails", "~> 8.1.2", ">= 8.1.2.1"
 gem "propshaft"
 gem "pg", "~> 1.1"
 gem "puma", ">= 5.0"
-gem "tailwindcss-rails"
+# Tailwind is bundled via Vite (@tailwindcss/vite); no Rails-side Tailwind needed.
 
 # Auth
 gem "devise"

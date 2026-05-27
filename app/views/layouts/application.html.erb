@@ -12,10 +12,9 @@
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
 
-    <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>
-    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= vite_client_tag %>
     <%= vite_javascript_tag "application.tsx" %>
+    <%= vite_stylesheet_tag "application.css" %>
   </head>
 
   <body class="bg-gray-50 text-gray-900 antialiased">

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Tell Tailwind v4 where to look for utility class usage.
+   Paths are relative to this file. */
+@source "../**/*.{ts,tsx}";
