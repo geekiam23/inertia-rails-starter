@@ -18,7 +18,7 @@ RSpec.describe Task, type: :model do
       older = create(:task, user: user, created_at: 2.days.ago)
       newer = create(:task, user: user, created_at: 1.hour.ago)
 
-      expect(Task.recent).to eq([newer, older])
+      expect(Task.recent).to eq([ newer, older ])
     end
   end
 end
