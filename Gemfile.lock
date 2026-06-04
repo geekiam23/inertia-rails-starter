@@ -128,7 +128,7 @@ GEM
       activesupport (>= 6.1)
     i18n (1.14.8)
       concurrent-ruby (~> 1.0)
-    image_processing (2.0.1)
+    image_processing (2.0.2)
     inertia_rails (3.21.1)
       railties (>= 6)
     io-console (0.8.2)
